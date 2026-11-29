@@ -73,3 +73,4 @@ run_utc,station,origin_utc,reason
 2026-10-16T01:28:54Z,BEX,2026-10-14T18:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
 2026-10-16T01:28:54Z,BEX,2026-10-14T19:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
 2026-11-29T03:48:18Z,HRL,2026-11-28T20:00:00Z,missing inputs: no2_lag_0
+2026-11-29T13:32:04Z,HRL,2026-11-28T20:00:00Z,missing inputs: no2_lag_0
