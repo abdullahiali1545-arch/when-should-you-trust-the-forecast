@@ -1,11 +1,11 @@
 {
-  "generated_utc": "2026-12-04T15:02:11Z",
+  "generated_utc": "2026-12-04T22:35:57Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
         "latest_obs_utc": "2026-12-03T23:00:00Z",
-        "data_delay_h": 16.0,
+        "data_delay_h": 23.6,
         "shadow_forecasts": 208,
         "new_forecasts": 0,
         "new_skips": 0,
@@ -32,7 +32,7 @@
     "KC1": {
       "run_status": {
         "latest_obs_utc": "2026-12-03T23:00:00Z",
-        "data_delay_h": 16.0,
+        "data_delay_h": 23.6,
         "shadow_forecasts": 217,
         "new_forecasts": 0,
         "new_skips": 0,
@@ -58,12 +58,7 @@
     },
     "BEX": {
       "run_status": {
-        "latest_obs_utc": "2026-12-03T23:00:00Z",
-        "data_delay_h": 16.0,
-        "shadow_forecasts": 217,
-        "new_forecasts": 0,
-        "new_skips": 0,
-        "new_scores": 0
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-03T23:00:00Z",
@@ -85,7 +80,12 @@
     },
     "HRL": {
       "run_status": {
-        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "latest_obs_utc": "2026-12-03T19:00:00Z",
+        "data_delay_h": 27.6,
+        "shadow_forecasts": 217,
+        "new_forecasts": 0,
+        "new_skips": 0,
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-03T19:00:00Z",
