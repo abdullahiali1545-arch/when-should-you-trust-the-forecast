@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-08T05:09:42Z",
+  "generated_utc": "2026-12-08T16:52:17Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
         "latest_obs_utc": "2026-12-07T23:00:00Z",
-        "data_delay_h": 6.2,
+        "data_delay_h": 17.9,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-07T23:00:00Z",
@@ -32,11 +32,11 @@
     "KC1": {
       "run_status": {
         "latest_obs_utc": "2026-12-07T23:00:00Z",
-        "data_delay_h": 6.2,
+        "data_delay_h": 17.9,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-07T23:00:00Z",
@@ -59,11 +59,11 @@
     "BEX": {
       "run_status": {
         "latest_obs_utc": "2026-12-07T22:00:00Z",
-        "data_delay_h": 7.2,
+        "data_delay_h": 18.9,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-07T22:00:00Z",
@@ -85,12 +85,7 @@
     },
     "HRL": {
       "run_status": {
-        "latest_obs_utc": "2026-12-07T18:00:00Z",
-        "data_delay_h": 11.2,
-        "shadow_forecasts": 192,
-        "new_forecasts": 6,
-        "new_skips": 0,
-        "new_scores": 4
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-07T18:00:00Z",
