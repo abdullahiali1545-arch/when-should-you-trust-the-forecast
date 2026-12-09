@@ -94,3 +94,5 @@ run_utc,station,origin_utc,reason
 2026-12-06T21:57:02Z,HRL,2026-12-05T17:00:00Z,missing inputs: pm2_5_lag_3
 2026-12-06T21:57:02Z,HRL,2026-12-05T19:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
 2026-12-06T21:57:02Z,HRL,2026-12-05T20:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
+2026-12-09T02:44:27Z,HRL,2026-12-08T00:00:00Z,missing inputs: pm2_5_lag_24
+2026-12-09T02:44:27Z,HRL,2026-12-08T01:00:00Z,missing inputs: pm2_5_lag_24
