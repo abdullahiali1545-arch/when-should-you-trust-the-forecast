@@ -1,93 +1,113 @@
 {
-  "generated_utc": "2026-12-10T06:57:30Z",
+  "generated_utc": "2026-12-11T00:20:33Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-10T00:00:00Z",
+        "data_delay_h": 24.3,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-08T23:00:00Z",
-        "target_utc": "2026-12-09T05:00:00Z",
-        "yhat_F3": 8.31576973291465,
+        "origin_utc": "2026-12-10T00:00:00Z",
+        "target_utc": "2026-12-10T06:00:00Z",
+        "yhat_F3": 7.681838848262232,
         "flag": "ok",
-        "data_delay_h": 3.7
+        "data_delay_h": 24.3
       },
       "scoreboard": {
-        "n_scored": 351,
-        "mae_F3": 6.391,
-        "mae_persistence": 7.165,
+        "n_scored": 357,
+        "mae_F3": 6.417,
+        "mae_persistence": 7.23,
         "n_warn": 133,
-        "n_ok": 217,
+        "n_ok": 223,
         "n_grey": 1,
         "mae_F3_warn": 9.321,
-        "mae_F3_ok": 4.612
+        "mae_F3_ok": 4.702
       }
     },
     "KC1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-10T00:00:00Z",
+        "data_delay_h": 24.3,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-08T23:00:00Z",
-        "target_utc": "2026-12-09T05:00:00Z",
-        "yhat_F3": 6.692214129528908,
+        "origin_utc": "2026-12-10T00:00:00Z",
+        "target_utc": "2026-12-10T06:00:00Z",
+        "yhat_F3": 6.326798407779985,
         "flag": "ok",
-        "data_delay_h": 3.7
+        "data_delay_h": 24.3
       },
       "scoreboard": {
-        "n_scored": 375,
-        "mae_F3": 4.635,
-        "mae_persistence": 4.659,
+        "n_scored": 381,
+        "mae_F3": 4.63,
+        "mae_persistence": 4.677,
         "n_warn": 126,
-        "n_ok": 249,
+        "n_ok": 255,
         "n_grey": 0,
         "mae_F3_warn": 7.932,
-        "mae_F3_ok": 2.967
+        "mae_F3_ok": 2.998
       }
     },
     "BEX": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-09T23:00:00Z",
+        "data_delay_h": 25.3,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-08T22:00:00Z",
-        "target_utc": "2026-12-09T04:00:00Z",
-        "yhat_F3": 6.890278268168143,
+        "origin_utc": "2026-12-09T23:00:00Z",
+        "target_utc": "2026-12-10T05:00:00Z",
+        "yhat_F3": 5.298442262268377,
         "flag": "ok",
-        "data_delay_h": 4.7
+        "data_delay_h": 25.3
       },
       "scoreboard": {
-        "n_scored": 370,
-        "mae_F3": 5.271,
-        "mae_persistence": 5.993,
-        "n_warn": 106,
-        "n_ok": 264,
+        "n_scored": 376,
+        "mae_F3": 5.23,
+        "mae_persistence": 5.971,
+        "n_warn": 109,
+        "n_ok": 267,
         "n_grey": 0,
-        "mae_F3_warn": 9.938,
-        "mae_F3_ok": 3.397
+        "mae_F3_warn": 9.753,
+        "mae_F3_ok": 3.383
       }
     },
     "HRL": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-09T04:00:00Z",
+        "data_delay_h": 44.3,
+        "shadow_forecasts": 199,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 4
       },
       "latest": {
-        "origin_utc": "2026-12-08T04:00:00Z",
-        "target_utc": "2026-12-08T10:00:00Z",
-        "yhat_F3": 11.623384195050932,
+        "origin_utc": "2026-12-09T04:00:00Z",
+        "target_utc": "2026-12-09T10:00:00Z",
+        "yhat_F3": 3.6582582240623216,
         "flag": "ok",
-        "data_delay_h": 22.7
+        "data_delay_h": 44.3
       },
       "scoreboard": {
-        "n_scored": 308,
-        "mae_F3": 8.988,
-        "mae_persistence": 9.367,
+        "n_scored": 312,
+        "mae_F3": 8.899,
+        "mae_persistence": 9.271,
         "n_warn": 89,
-        "n_ok": 219,
+        "n_ok": 223,
         "n_grey": 0,
         "mae_F3_warn": 24.104,
-        "mae_F3_ok": 2.845
+        "mae_F3_ok": 2.83
       }
     }
   },
