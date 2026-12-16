@@ -1,69 +1,64 @@
 {
-  "generated_utc": "2026-12-16T00:31:10Z",
+  "generated_utc": "2026-12-16T12:32:14Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "latest_obs_utc": "2026-12-14T18:00:00Z",
-        "data_delay_h": 30.5,
+        "latest_obs_utc": "2026-12-16T00:00:00Z",
+        "data_delay_h": 12.5,
         "shadow_forecasts": 217,
-        "new_forecasts": 0,
+        "new_forecasts": 6,
         "new_skips": 0,
-        "new_scores": 0
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-14T18:00:00Z",
-        "target_utc": "2026-12-15T00:00:00Z",
-        "yhat_F3": 9.230533036770614,
+        "origin_utc": "2026-12-16T00:00:00Z",
+        "target_utc": "2026-12-16T06:00:00Z",
+        "yhat_F3": 9.292865006008649,
         "flag": "ok",
-        "data_delay_h": 9.8
+        "data_delay_h": 12.5
       },
       "scoreboard": {
-        "n_scored": 387,
-        "mae_F3": 6.282,
-        "mae_persistence": 7.359,
+        "n_scored": 393,
+        "mae_F3": 6.249,
+        "mae_persistence": 7.338,
         "n_warn": 143,
-        "n_ok": 243,
+        "n_ok": 249,
         "n_grey": 1,
         "mae_F3_warn": 8.972,
-        "mae_F3_ok": 4.713
+        "mae_F3_ok": 4.699
       }
     },
     "KC1": {
       "run_status": {
-        "latest_obs_utc": "2026-12-15T00:00:00Z",
-        "data_delay_h": 24.5,
+        "latest_obs_utc": "2026-12-16T00:00:00Z",
+        "data_delay_h": 12.5,
         "shadow_forecasts": 217,
-        "new_forecasts": 0,
+        "new_forecasts": 6,
         "new_skips": 0,
-        "new_scores": 0
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-15T00:00:00Z",
-        "target_utc": "2026-12-15T06:00:00Z",
-        "yhat_F3": 4.167917115584833,
+        "origin_utc": "2026-12-16T00:00:00Z",
+        "target_utc": "2026-12-16T06:00:00Z",
+        "yhat_F3": 4.579070887291242,
         "flag": "ok",
-        "data_delay_h": 3.8
+        "data_delay_h": 12.5
       },
       "scoreboard": {
-        "n_scored": 411,
-        "mae_F3": 4.555,
-        "mae_persistence": 4.658,
+        "n_scored": 417,
+        "mae_F3": 4.504,
+        "mae_persistence": 4.61,
         "n_warn": 132,
-        "n_ok": 279,
+        "n_ok": 285,
         "n_grey": 0,
         "mae_F3_warn": 7.749,
-        "mae_F3_ok": 3.043
+        "mae_F3_ok": 3.001
       }
     },
     "BEX": {
       "run_status": {
-        "latest_obs_utc": "2026-12-14T23:00:00Z",
-        "data_delay_h": 25.5,
-        "shadow_forecasts": 217,
-        "new_forecasts": 0,
-        "new_skips": 0,
-        "new_scores": 0
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-14T23:00:00Z",
@@ -85,29 +80,29 @@
     },
     "HRL": {
       "run_status": {
-        "latest_obs_utc": "2026-12-14T04:00:00Z",
-        "data_delay_h": 44.5,
+        "latest_obs_utc": "2026-12-15T11:00:00Z",
+        "data_delay_h": 25.5,
         "shadow_forecasts": 208,
-        "new_forecasts": 0,
+        "new_forecasts": 6,
         "new_skips": 0,
-        "new_scores": 0
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-14T04:00:00Z",
-        "target_utc": "2026-12-14T10:00:00Z",
-        "yhat_F3": 2.5317982572453217,
+        "origin_utc": "2026-12-15T11:00:00Z",
+        "target_utc": "2026-12-15T17:00:00Z",
+        "yhat_F3": 4.887037600426793,
         "flag": "ok",
-        "data_delay_h": 23.8
+        "data_delay_h": 25.5
       },
       "scoreboard": {
-        "n_scored": 342,
-        "mae_F3": 8.232,
-        "mae_persistence": 8.61,
+        "n_scored": 348,
+        "mae_F3": 8.105,
+        "mae_persistence": 8.482,
         "n_warn": 89,
-        "n_ok": 253,
+        "n_ok": 259,
         "n_grey": 0,
         "mae_F3_warn": 24.104,
-        "mae_F3_ok": 2.648
+        "mae_F3_ok": 2.607
       }
     }
   },
