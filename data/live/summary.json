@@ -1,15 +1,10 @@
 {
-  "generated_utc": "2026-12-18T20:37:03Z",
+  "generated_utc": "2026-12-19T00:45:28Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "latest_obs_utc": "2026-12-18T00:00:00Z",
-        "data_delay_h": 20.6,
-        "shadow_forecasts": 217,
-        "new_forecasts": 0,
-        "new_skips": 0,
-        "new_scores": 0
+        "error": "HTTPError: HTTP Error 502: Bad Gateway"
       },
       "latest": {
         "origin_utc": "2026-12-18T00:00:00Z",
@@ -31,7 +26,7 @@
     },
     "KC1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 504: Gateway Timeout"
+        "error": "HTTPError: HTTP Error 502: Bad Gateway"
       },
       "latest": {
         "origin_utc": "2026-12-18T00:00:00Z",
