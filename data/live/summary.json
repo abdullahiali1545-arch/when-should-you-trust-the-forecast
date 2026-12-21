@@ -1,54 +1,64 @@
 {
-  "generated_utc": "2026-12-21T05:53:05Z",
+  "generated_utc": "2026-12-21T15:45:28Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-21T09:00:00Z",
+        "data_delay_h": 6.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-18T00:00:00Z",
-        "target_utc": "2026-12-18T06:00:00Z",
-        "yhat_F3": 5.420762505036435,
+        "origin_utc": "2026-12-21T09:00:00Z",
+        "target_utc": "2026-12-21T15:00:00Z",
+        "yhat_F3": 9.21028790563702,
         "flag": "ok",
-        "data_delay_h": 8.5
+        "data_delay_h": 6.8
       },
       "scoreboard": {
-        "n_scored": 405,
-        "mae_F3": 6.202,
-        "mae_persistence": 7.289,
-        "n_warn": 143,
-        "n_ok": 261,
+        "n_scored": 411,
+        "mae_F3": 6.145,
+        "mae_persistence": 7.246,
+        "n_warn": 147,
+        "n_ok": 263,
         "n_grey": 1,
-        "mae_F3_warn": 8.972,
-        "mae_F3_ok": 4.697
+        "mae_F3_warn": 8.81,
+        "mae_F3_ok": 4.667
       }
     },
     "KC1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-21T09:00:00Z",
+        "data_delay_h": 6.8,
+        "shadow_forecasts": 215,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-18T00:00:00Z",
-        "target_utc": "2026-12-18T06:00:00Z",
-        "yhat_F3": 3.561054855126457,
+        "origin_utc": "2026-12-21T09:00:00Z",
+        "target_utc": "2026-12-21T15:00:00Z",
+        "yhat_F3": 3.678666525932392,
         "flag": "ok",
-        "data_delay_h": 8.5
+        "data_delay_h": 6.8
       },
       "scoreboard": {
-        "n_scored": 429,
-        "mae_F3": 4.45,
-        "mae_persistence": 4.566,
+        "n_scored": 435,
+        "mae_F3": 4.398,
+        "mae_persistence": 4.518,
         "n_warn": 132,
-        "n_ok": 297,
+        "n_ok": 303,
         "n_grey": 0,
         "mae_F3_warn": 7.749,
-        "mae_F3_ok": 2.984
+        "mae_F3_ok": 2.937
       }
     },
     "BEX": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-18T00:00:00Z",
@@ -70,24 +80,29 @@
     },
     "HRL": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-21T08:00:00Z",
+        "data_delay_h": 7.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-17T20:00:00Z",
-        "target_utc": "2026-12-18T02:00:00Z",
-        "yhat_F3": 2.5211501084972587,
+        "origin_utc": "2026-12-21T08:00:00Z",
+        "target_utc": "2026-12-21T14:00:00Z",
+        "yhat_F3": 2.918683063706625,
         "flag": "ok",
-        "data_delay_h": 12.5
+        "data_delay_h": 7.8
       },
       "scoreboard": {
-        "n_scored": 360,
-        "mae_F3": 7.896,
-        "mae_persistence": 8.286,
+        "n_scored": 366,
+        "mae_F3": 7.78,
+        "mae_persistence": 8.154,
         "n_warn": 89,
-        "n_ok": 271,
+        "n_ok": 277,
         "n_grey": 0,
         "mae_F3_warn": 24.104,
-        "mae_F3_ok": 2.573
+        "mae_F3_ok": 2.535
       }
     }
   },
