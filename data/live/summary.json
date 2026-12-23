@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-23T07:22:00Z",
+  "generated_utc": "2026-12-23T15:51:43Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
         "latest_obs_utc": "2026-12-23T00:00:00Z",
-        "data_delay_h": 7.4,
+        "data_delay_h": 15.9,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-23T00:00:00Z",
@@ -32,11 +32,11 @@
     "KC1": {
       "run_status": {
         "latest_obs_utc": "2026-12-23T00:00:00Z",
-        "data_delay_h": 7.4,
+        "data_delay_h": 15.9,
         "shadow_forecasts": 215,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-23T00:00:00Z",
@@ -81,11 +81,11 @@
     "HRL": {
       "run_status": {
         "latest_obs_utc": "2026-12-22T20:00:00Z",
-        "data_delay_h": 11.4,
+        "data_delay_h": 19.9,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-22T20:00:00Z",
