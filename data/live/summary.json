@@ -1,15 +1,10 @@
 {
-  "generated_utc": "2026-12-27T07:23:17Z",
+  "generated_utc": "2026-12-27T15:26:58Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "latest_obs_utc": "2026-12-26T23:00:00Z",
-        "data_delay_h": 8.4,
-        "shadow_forecasts": 217,
-        "new_forecasts": 6,
-        "new_skips": 0,
-        "new_scores": 6
+        "error": "HTTPError: HTTP Error 502: Bad Gateway"
       },
       "latest": {
         "origin_utc": "2026-12-26T23:00:00Z",
@@ -31,12 +26,7 @@
     },
     "KC1": {
       "run_status": {
-        "latest_obs_utc": "2026-12-26T23:00:00Z",
-        "data_delay_h": 8.4,
-        "shadow_forecasts": 217,
-        "new_forecasts": 6,
-        "new_skips": 0,
-        "new_scores": 6
+        "error": "HTTPError: HTTP Error 502: Bad Gateway"
       },
       "latest": {
         "origin_utc": "2026-12-26T23:00:00Z",
@@ -58,7 +48,7 @@
     },
     "BEX": {
       "run_status": {
-        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "error": "HTTPError: HTTP Error 502: Bad Gateway"
       },
       "latest": {
         "origin_utc": "2026-12-25T23:00:00Z",
@@ -81,11 +71,11 @@
     "HRL": {
       "run_status": {
         "latest_obs_utc": "2026-12-26T20:00:00Z",
-        "data_delay_h": 11.4,
+        "data_delay_h": 19.4,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-26T20:00:00Z",
