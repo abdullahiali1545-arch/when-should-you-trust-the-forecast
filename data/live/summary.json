@@ -1,10 +1,15 @@
 {
-  "generated_utc": "2026-12-27T15:26:58Z",
+  "generated_utc": "2026-12-27T20:45:45Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-26T23:00:00Z",
+        "data_delay_h": 21.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 0,
+        "new_skips": 0,
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-26T23:00:00Z",
@@ -26,7 +31,12 @@
     },
     "KC1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-26T23:00:00Z",
+        "data_delay_h": 21.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 0,
+        "new_skips": 0,
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-26T23:00:00Z",
@@ -48,30 +58,35 @@
     },
     "BEX": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 502: Bad Gateway"
+        "latest_obs_utc": "2026-12-26T22:00:00Z",
+        "data_delay_h": 22.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-25T23:00:00Z",
-        "target_utc": "2026-12-26T05:00:00Z",
-        "yhat_F3": 3.7325116308334967,
+        "origin_utc": "2026-12-26T22:00:00Z",
+        "target_utc": "2026-12-27T04:00:00Z",
+        "yhat_F3": 4.509682649354026,
         "flag": "ok",
-        "data_delay_h": 25.9
+        "data_delay_h": 22.8
       },
       "scoreboard": {
-        "n_scored": 430,
-        "mae_F3": 4.77,
-        "mae_persistence": 5.485,
+        "n_scored": 436,
+        "mae_F3": 4.742,
+        "mae_persistence": 5.428,
         "n_warn": 115,
-        "n_ok": 315,
+        "n_ok": 321,
         "n_grey": 0,
         "mae_F3_warn": 9.447,
-        "mae_F3_ok": 3.062
+        "mae_F3_ok": 3.057
       }
     },
     "HRL": {
       "run_status": {
         "latest_obs_utc": "2026-12-26T20:00:00Z",
-        "data_delay_h": 19.4,
+        "data_delay_h": 24.8,
         "shadow_forecasts": 217,
         "new_forecasts": 0,
         "new_skips": 0,
