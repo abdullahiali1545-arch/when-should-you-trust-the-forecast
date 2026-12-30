@@ -1,15 +1,15 @@
 {
-  "generated_utc": "2026-12-30T09:31:22Z",
+  "generated_utc": "2026-12-30T17:45:59Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
         "latest_obs_utc": "2026-12-30T00:00:00Z",
-        "data_delay_h": 9.5,
+        "data_delay_h": 17.8,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-30T00:00:00Z",
@@ -32,11 +32,11 @@
     "KC1": {
       "run_status": {
         "latest_obs_utc": "2026-12-30T00:00:00Z",
-        "data_delay_h": 9.5,
+        "data_delay_h": 17.8,
         "shadow_forecasts": 217,
-        "new_forecasts": 6,
+        "new_forecasts": 0,
         "new_skips": 0,
-        "new_scores": 6
+        "new_scores": 0
       },
       "latest": {
         "origin_utc": "2026-12-30T00:00:00Z",
@@ -58,12 +58,7 @@
     },
     "BEX": {
       "run_status": {
-        "latest_obs_utc": "2026-12-30T00:00:00Z",
-        "data_delay_h": 9.5,
-        "shadow_forecasts": 217,
-        "new_forecasts": 6,
-        "new_skips": 0,
-        "new_scores": 6
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-30T00:00:00Z",
@@ -85,24 +80,29 @@
     },
     "HRL": {
       "run_status": {
-        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
+        "latest_obs_utc": "2026-12-29T20:00:00Z",
+        "data_delay_h": 21.8,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-28T20:00:00Z",
-        "target_utc": "2026-12-29T02:00:00Z",
-        "yhat_F3": 5.91431741932374,
+        "origin_utc": "2026-12-29T20:00:00Z",
+        "target_utc": "2026-12-30T02:00:00Z",
+        "yhat_F3": 2.510844654353372,
         "flag": "ok",
-        "data_delay_h": 7.8
+        "data_delay_h": 21.8
       },
       "scoreboard": {
-        "n_scored": 414,
-        "mae_F3": 7.081,
-        "mae_persistence": 7.362,
+        "n_scored": 420,
+        "mae_F3": 6.992,
+        "mae_persistence": 7.283,
         "n_warn": 98,
-        "n_ok": 316,
+        "n_ok": 322,
         "n_grey": 0,
         "mae_F3_warn": 22.168,
-        "mae_F3_ok": 2.402
+        "mae_F3_ok": 2.374
       }
     }
   },
