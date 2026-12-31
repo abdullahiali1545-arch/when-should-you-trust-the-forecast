@@ -106,3 +106,8 @@ run_utc,station,origin_utc,reason
 2026-12-31T15:27:07Z,MY1,2026-12-30T17:00:00Z,missing inputs: pm2_5_lag_3
 2026-12-31T15:27:07Z,MY1,2026-12-30T18:00:00Z,missing inputs: pm2_5_lag_3
 2026-12-31T15:27:07Z,MY1,2026-12-30T20:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
+2026-12-31T21:56:38Z,MY1,2026-12-30T15:00:00Z,"missing inputs: pm2_5_lag_0,pm2_5_lag_1,no2_lag_0,pm2_5_delta_6h"
+2026-12-31T21:56:38Z,MY1,2026-12-30T16:00:00Z,missing inputs: pm2_5_lag_1
+2026-12-31T21:56:38Z,MY1,2026-12-30T17:00:00Z,missing inputs: pm2_5_lag_3
+2026-12-31T21:56:38Z,MY1,2026-12-30T18:00:00Z,missing inputs: pm2_5_lag_3
+2026-12-31T21:56:38Z,MY1,2026-12-30T20:00:00Z,"missing inputs: pm2_5_lag_6,pm2_5_delta_6h"
