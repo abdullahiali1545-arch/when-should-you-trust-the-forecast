@@ -1,54 +1,64 @@
 {
-  "generated_utc": "2027-01-02T01:16:57Z",
+  "generated_utc": "2027-01-02T07:54:49Z",
   "note": "Descriptive only until 26 weeks incl. a full Jan-Mar (PROJECT_SPEC 2026-09-29).",
   "stations": {
     "MY1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 404: Not Found"
+        "latest_obs_utc": "2027-01-01T23:00:00Z",
+        "data_delay_h": 8.9,
+        "shadow_forecasts": 208,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 1
       },
       "latest": {
-        "origin_utc": "2026-12-30T19:00:00Z",
-        "target_utc": "2026-12-31T01:00:00Z",
-        "yhat_F3": 5.816403642941124,
-        "flag": "ok",
-        "data_delay_h": 10.8
+        "origin_utc": "2027-01-01T23:00:00Z",
+        "target_utc": "2027-01-02T05:00:00Z",
+        "yhat_F3": 8.499232292945566,
+        "flag": "warn",
+        "data_delay_h": 8.9
       },
       "scoreboard": {
-        "n_scored": 471,
-        "mae_F3": 5.762,
-        "mae_persistence": 6.943,
+        "n_scored": 472,
+        "mae_F3": 5.755,
+        "mae_persistence": 6.928,
         "n_warn": 159,
-        "n_ok": 311,
+        "n_ok": 312,
         "n_grey": 1,
         "mae_F3_warn": 8.418,
-        "mae_F3_ok": 4.414
+        "mae_F3_ok": 4.407
       }
     },
     "KC1": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 404: Not Found"
+        "latest_obs_utc": "2027-01-01T23:00:00Z",
+        "data_delay_h": 8.9,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-30T23:00:00Z",
-        "target_utc": "2026-12-31T05:00:00Z",
-        "yhat_F3": 2.716523475603682,
+        "origin_utc": "2027-01-01T23:00:00Z",
+        "target_utc": "2027-01-02T05:00:00Z",
+        "yhat_F3": 3.9778160641321096,
         "flag": "ok",
-        "data_delay_h": 7.8
+        "data_delay_h": 8.9
       },
       "scoreboard": {
-        "n_scored": 495,
-        "mae_F3": 4.095,
-        "mae_persistence": 4.185,
+        "n_scored": 501,
+        "mae_F3": 4.065,
+        "mae_persistence": 4.16,
         "n_warn": 143,
-        "n_ok": 352,
+        "n_ok": 358,
         "n_grey": 0,
         "mae_F3_warn": 7.417,
-        "mae_F3_ok": 2.746
+        "mae_F3_ok": 2.726
       }
     },
     "BEX": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 404: Not Found"
+        "error": "URLError: <urlopen error _ssl.c:994: The handshake operation timed out>"
       },
       "latest": {
         "origin_utc": "2026-12-30T23:00:00Z",
@@ -70,24 +80,29 @@
     },
     "HRL": {
       "run_status": {
-        "error": "HTTPError: HTTP Error 404: Not Found"
+        "latest_obs_utc": "2027-01-01T20:00:00Z",
+        "data_delay_h": 11.9,
+        "shadow_forecasts": 217,
+        "new_forecasts": 6,
+        "new_skips": 0,
+        "new_scores": 6
       },
       "latest": {
-        "origin_utc": "2026-12-30T20:00:00Z",
-        "target_utc": "2026-12-31T02:00:00Z",
-        "yhat_F3": 3.01809722950022,
+        "origin_utc": "2027-01-01T20:00:00Z",
+        "target_utc": "2027-01-02T02:00:00Z",
+        "yhat_F3": 3.1736309389238064,
         "flag": "ok",
-        "data_delay_h": 10.8
+        "data_delay_h": 11.9
       },
       "scoreboard": {
-        "n_scored": 426,
-        "mae_F3": 6.922,
-        "mae_persistence": 7.186,
+        "n_scored": 432,
+        "mae_F3": 6.861,
+        "mae_persistence": 7.11,
         "n_warn": 98,
-        "n_ok": 328,
+        "n_ok": 334,
         "n_grey": 0,
         "mae_F3_warn": 22.168,
-        "mae_F3_ok": 2.366
+        "mae_F3_ok": 2.369
       }
     }
   },
